@@ -1,0 +1,28 @@
+A Program to show how to configure simple spring boot schedulers and how to use configure fixedDelay, fixedRate and initialDelay:
+Programs:
+* SpringBootSchedulerApplication1Application.java
+* SchedulerConfig.java
+* AppSchedulers.java
+Notes:
+* @EnableScheduling annotation is used to enable spring scheduled task execution capability.
+* It can used at class level only.
+* @Scheduled annotation can marks a method to be scheduled. Exactly one of the cron, fixedDelay, or fixedRate attributes must be specified. 
+* It can used at method, annotation level.
+* The @Scheduled annotation can accept some attributes those are cron, zone, fixedDelay, fixedDelayString, fixedRate, fixedRateString, initialDelay, initialDelayString and timeUnit 
+* The fixedDelay attribute is used to execute task with given delay and the delay is calculated by previous task ending onwards.
+* The fixedRate attribute is used to execute task with give rate and the rate is calculated by previous task starting onwards.
+* The initialDelay attribute is used to add some delay at initial task starting.
+Output:
+From doSchedulerWork2 method: Timestamp: Wed Sep 17 22:57:29 IST 2025, ThreadName: scheduling-1
+From doSchedulerWork1 method: Timestamp: Wed Sep 17 22:57:29 IST 2025, ThreadName: scheduling-1
+From main method in SpringBootSchedulerApplication1Application class.
+From doSchedulerWork2 method: Timestamp: Wed Sep 17 22:57:32 IST 2025, ThreadName: scheduling-1
+From doSchedulerWork3 method: Timestamp: Wed Sep 17 22:57:32 IST 2025, ThreadName: scheduling-1
+From doSchedulerWork3 method: Timestamp: Wed Sep 17 22:57:34 IST 2025, ThreadName: scheduling-1
+From doSchedulerWork1 method: Timestamp: Wed Sep 17 22:57:34 IST 2025, ThreadName: scheduling-1
+From doSchedulerWork2 method: Timestamp: Wed Sep 17 22:57:35 IST 2025, ThreadName: scheduling-1
+From doSchedulerWork3 method: Timestamp: Wed Sep 17 22:57:36 IST 2025, ThreadName: scheduling-1
+From doSchedulerWork2 method: Timestamp: Wed Sep 17 22:57:38 IST 2025, ThreadName: scheduling-1
+From doSchedulerWork3 method: Timestamp: Wed Sep 17 22:57:38 IST 2025, ThreadName: scheduling-1
+From doSchedulerWork1 method: Timestamp: Wed Sep 17 22:57:39 IST 2025, ThreadName: scheduling-1
+From doSchedulerWork3 method: Timestamp: Wed Sep 17 22:57:40 IST 2025, ThreadName: scheduling-1
