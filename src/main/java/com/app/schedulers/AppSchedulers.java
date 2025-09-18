@@ -9,17 +9,17 @@ import org.springframework.stereotype.Component;
 public class AppSchedulers {
 	
 	@Scheduled(fixedDelay = 5000)
-	public void doSchedulerWork1() throws Exception {
+	public void doSchedulerWork1() {
 		System.out.println("From doSchedulerWork1 method: Timestamp: "+new Date()+", ThreadName: "+Thread.currentThread().getName());
 	}
 	
 	@Scheduled(fixedRate = 3000)
-	public void doSchedulerWork2() throws Exception {
+	public void doSchedulerWork2() {
 		System.out.println("From doSchedulerWork2 method: Timestamp: "+new Date()+", ThreadName: "+Thread.currentThread().getName());
 	}
 	
 	@Scheduled(fixedRate = 2000, initialDelay = 3000)
-	public void doSchedulerWork3() throws Exception {
+	public void doSchedulerWork3() {
 		System.out.println("From doSchedulerWork3 method: Timestamp: "+new Date()+", ThreadName: "+Thread.currentThread().getName());
 	}
 }

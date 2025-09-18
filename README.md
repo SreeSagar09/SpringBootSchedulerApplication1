@@ -1,1 +1,1 @@
-A Program to show how to configure simple spring boot schedulers and how to use configure fixedDelay, fixedRate and initialDelay:
+A Program to show how to configure simple spring boot schedulers and how to configure fixedDelay, fixedRate and initialDelay:
